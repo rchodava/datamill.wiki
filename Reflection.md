@@ -1,5 +1,3 @@
-## Reflection
-
 One of the primary utilities in datamill is an API for performing reflection on your Java classes. A core concept in 
 this reflection API is an outline. An outline provides an easy way for you to get the names of the various properties 
 and methods of your classes. For example, let's build an outline for a simple entity:
