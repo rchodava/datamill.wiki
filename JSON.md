@@ -1,4 +1,4 @@
-A particular type of `Value` (see [[Values|Values]]) in datamill is a JSON object, created using the `org.chodavarapu.datamill.json.JsonObject` class. This class offers a fluent API to allow you to quickly create a JSON object in Java:
+A particular type of `Value` (see [[Values]]) in datamill is a JSON object, created using the `org.chodavarapu.datamill.json.JsonObject` class. This class offers a fluent API to allow you to quickly create a JSON object in Java:
 
 ```java
     JsonObject json = new JsonObject()
