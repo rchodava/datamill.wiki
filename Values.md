@@ -7,7 +7,7 @@ datamill offers a fluent API for dealing with values of various types. A primary
             request.respond().notFound()));
 ```
 
-Here, the request URI parameter "id", retrieved using `request.uriParameter("id")` returns a `org.chodavarapu.datamill.values.Value`, the main interface
+Here, the request URI parameter "id", retrieved using `request.uriParameter("id")` returns a `foundation.stack.datamill.values.Value`, the main interface
 for the values API. This URI parameter, as with all URI parameters, is originally a string value. But notice that it is
 easily converted into a long value using the `asLong()` method. There is a method to quickly cast to all the primitive
 types. Another example of where values are returned is when you access database row data:
