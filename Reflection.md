@@ -71,8 +71,8 @@ public class Main {
         
         String entityName = streamOutline.name(); // returns "NewsStream"
         String titleName = streamOutline.name(streamOutline.members().getTitle()); // returns "title"
-        String imageUrlName = streamOutline.name(streamOutline.members().getTitle()); // returns "imageUrl"
-        String descriptionName = streamOutline.name(members -> members.setTitle("")); // returns "description"
+        String imageUrlName = streamOutline.name(streamOutline.members().getImageUrl()); // returns "imageUrl"
+        String descriptionName = streamOutline.name(members -> members.setDescription("")); // returns "description"
     }
 }
 ```
