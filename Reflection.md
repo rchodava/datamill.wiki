@@ -3,8 +3,8 @@ this reflection API is an outline. An outline provides an easy way for you to ge
 and methods of your classes. For example, let's build an outline for a simple entity:
 
 ```java
-import org.chodavarapu.datamill.reflection.Outline;
-import org.chodavarapu.datamill.reflection.OutlineBuilder;
+import foundation.stack.datamill.reflection.Outline;
+import foundation.stack.datamill.reflection.OutlineBuilder;
 
 public class Main {
     public class SystemUser {
@@ -45,8 +45,8 @@ the correct name. Note also that this mechanism means that we are not resorting 
 Here is another example showing outlines at work:
 
 ```java
-import org.chodavarapu.datamill.reflection.Outline;
-import org.chodavarapu.datamill.reflection.OutlineBuilder;
+import foundation.stack.datamill.reflection.Outline;
+import foundation.stack.datamill.reflection.OutlineBuilder;
 
 public class Main {
     public class NewsStream {
