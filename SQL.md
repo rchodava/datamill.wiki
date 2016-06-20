@@ -56,3 +56,5 @@ public class UserRepository extends Repository<User> {
 ```
 
 **Note:** Right now, we only support MySQL! Other databases may work with the queries that are generated but we haven't tested it.
+
+The SQL support is built on the excellent [[https://github.com/davidmoten/rxjava-jdbc]]
