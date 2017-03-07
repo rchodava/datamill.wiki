@@ -4,7 +4,7 @@ datamill has a `DatabaseClient` for doing SQL queries - it has an API for buildi
 DatabaseClient client = new DatabaseClient("jdbc:mysql://localhost:3306/db", "user", "pass123");
 client.selectAllIn(outline)
     .from(outline)
-    .where().eq(outline.member(m -> m.getUserName()), userName)
+    .where(c -> c.eq(outline.member(m -> m.getUserName()), userName))
     .execute()
     .map(r -> outline.wrap(new User())
         .set(m -> m.getId(), r.column(outline.member(m -> m.getId())))
@@ -42,7 +42,7 @@ public class UserRepository extends Repository<User> {
                 (client, outline) ->
                         client.selectAllIn(outline)
                                 .from(outline)
-                                .where().eq(outline.member(m -> m.getUserName()), userName)
+                                .where(c -> c.eq(outline.member(m -> m.getUserName()), userName))
                                 .execute()
                                 .map(r -> outline.wrap(new User())
                                         .set(m -> m.getId(), r.column(outline.member(m -> m.getId())))
